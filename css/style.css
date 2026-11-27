@@ -497,6 +497,11 @@ svg { display: block; }
 .card:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: var(--accent); }
 .card[hidden] { display: none; }
 
+.collapsed > .extra { display: none; }
+.show-more-row { display: flex; justify-content: center; margin-top: 32px; }
+.show-more-row[hidden] { display: none; }
+.show-more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
 .thumb {
   position: relative;
   display: block;

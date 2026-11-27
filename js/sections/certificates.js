@@ -1,4 +1,3 @@
-/* Certificates section: certificate cards that open in the viewer pop-up (ui/viewer.js). */
 (() => {
   "use strict";
 
@@ -55,7 +54,10 @@
   }
 
   function renderCertificates() {
-    $("#cert-grid").append(...certificates.map(certificateCard));
+    const grid = $("#cert-grid");
+    grid.append(...certificates.map(certificateCard));
+    // One row on wide screens (3 per row); the rest behind "Show all"
+    Site.showMore(grid, 3, "certificates");
   }
 
   Site.renderCertificates = renderCertificates;

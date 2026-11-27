@@ -46,6 +46,7 @@
     ),
     download: stroke('<path d="M12 4v11"/>', '<path d="m7 10 5 5 5-5"/>', '<path d="M5 20h14"/>'),
     arrow: stroke('<path d="M5 12h14"/>', '<path d="m13 6 6 6-6 6"/>'),
+    chevron: stroke('<path d="m6 9 6 6 6-6"/>'),
     copy: stroke('<rect x="9" y="9" width="11" height="11" rx="2"/>', '<path d="M5 15V6a2 2 0 0 1 2-2h9"/>'),
     sun: stroke(
       '<circle cx="12" cy="12" r="4"/>',

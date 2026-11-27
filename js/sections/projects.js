@@ -79,6 +79,8 @@
     const featureFirst = projects.length % 2 === 1;
     grid.append(...projects.map((p, i) => projectCard(p, featureFirst && i === 0)));
 
+    const more = Site.showMore(grid, featureFirst ? 3 : 4, "projects");
+
     // Tag filter (only worth showing with 3+ projects and 2+ different tags)
     const tags = [...new Set(projects.flatMap((p) => (p.tags || []).filter(has).map(clean)))];
     if (projects.length < 3 || tags.length < 2) return;
@@ -90,6 +92,8 @@
       grid.querySelectorAll(".card").forEach((card) => {
         card.hidden = tag !== "All" && !card.dataset.tags.split("|").includes(tag);
       });
+      
+      if (more) more.pause(tag !== "All");
     }
     $("#project-filters").append(...chips);
   }

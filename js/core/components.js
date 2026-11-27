@@ -53,5 +53,44 @@
     );
   }
 
-  Object.assign(Site, { imageOr, pdfFallback, socialLinks });
+  function showMore(grid, limit, noun) {
+    const cards = [...grid.children];
+    if (cards.length <= limit) return null;
+    const extra = cards.slice(limit);
+    extra.forEach((c) => c.classList.add("extra"));
+
+    const label = el("span", {});
+    const button = el(
+      "button",
+      { class: "btn show-more", type: "button", "aria-controls": grid.id, onclick: () => toggle(!isOpen()) },
+      label,
+      icon("chevron"),
+    );
+    const row = el("div", { class: "show-more-row" }, button);
+    grid.after(row);
+
+    const isOpen = () => button.getAttribute("aria-expanded") === "true";
+    function set(open) {
+      grid.classList.toggle("collapsed", !open);
+      button.setAttribute("aria-expanded", String(open));
+      label.textContent = open ? "Show less" : `Show all ${cards.length} ${noun}`;
+    }
+    function toggle(open) {
+      // Newly shown cards fade in one after another, starting right away
+      if (open) extra.forEach((c, i) => c.style.setProperty("--d", `${Math.min(i, 5) * 90}ms`));
+      set(open);
+      // After hiding cards, jump back to the section so the visitor isn't left further down the page
+      if (!open) grid.closest("section").scrollIntoView({ block: "start" });
+    }
+    set(false);
+
+    return {
+      pause(on) {
+        row.hidden = on;
+        grid.classList.toggle("collapsed", !on && !isOpen());
+      },
+    };
+  }
+
+  Object.assign(Site, { imageOr, pdfFallback, socialLinks, showMore });
 })();
