@@ -10,6 +10,7 @@
     o: "#d97706",
     w: "#fff7d6",
     r: "#ef4444",
+    R: "#b91c1c",
     t: "#2dd4bf",
     T: "#0f766e",
     b: "#6366f1",
@@ -137,6 +138,32 @@
     "..WWWWWW....",
     "....cc.cc...",
     "....c...c...",
+  ]);
+  // The chicken sitting in the car: same as chick1 without the legs
+  art("chickSit", [
+    ".....rr.....",
+    "....rrr.....",
+    "....WWWW....",
+    "...WWmWcc...",
+    "...WWWWcc...",
+    "...WWWWr....",
+    "..WWWWWW....",
+    ".WWWWWWWW...",
+    ".WWWWWWWW...",
+    "..WWWWWW....",
+  ]);
+
+  // Little red convertible the chicken rides back to the top (front faces right, like the chicken)
+  art("car", [
+    "...............l....",
+    "..............l.....",
+    ".rrrrrrrrrrrrrrrrr..",
+    "rrrrrrrrrrrrrrrrrrrr",
+    "rRrrrrrrrrrrrrrrrrry",
+    "RRRRRRRRRRRRRRRRRRRR",
+    "..mmm.........mmm...",
+    "..mlm.........mlm...",
+    "..mmm.........mmm...",
   ]);
 
   // Stepped mountain silhouette tile
