@@ -47,7 +47,7 @@
     });
   }
 
-  // A dotted divider under each section, drifting clouds, and bushes/mushrooms sitting on the divider.
+  // A dotted divider under each section, drifting clouds, and bushes sitting on the divider.
   function placeDecor(boxes, W) {
     boxes.forEach((b, i) => {
       const r = rng(i * 97 + 13);
@@ -58,8 +58,8 @@
       for (let k = 0; k < (wide ? 2 : 1); k++) {
         put(layer, "cloud", r() * (W - 80), b.top + 14 + r() * Math.min(80, (b.bottom - b.top) / 3), 4, "deco cloud");
       }
-      ["bush", "mushroom", "bush"]
-        .slice(0, wide ? 3 : 2)
+      ["bush", "bush"]
+        .slice(0, wide ? 2 : 1)
         .forEach((n) => put(layer, n, r() * (W - 60), b.bottom - 4 - SP[n].h * 3, 3, "deco"));
     });
   }

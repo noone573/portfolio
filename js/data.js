@@ -22,7 +22,7 @@ window.PORTFOLIO = {
     ]
   },
   "about": [
-    "I am currently a 4th year Bachelor of Science in Computer Science student, primarily focused on completing my thesis. After graduation, I plan to dedicate more time to personal and professional growth by continuously expanding my knowledge, learning new technologies, developing more projects, and earning relevant certifications. My goal is to strengthen my technical skills, gain valuable experience, and build a more competitive resume as I prepare for future opportunities in the field of web development."
+    "I am currently a 4th year Bachelor of Science in Computer Science student. After graduation, I plan to dedicate more time to personal and professional growth by continuously expanding my knowledge, learning new technologies, developing more projects, and earning relevant certifications. My goal is to strengthen my technical skills, gain valuable experience, and build a more competitive resume as I prepare for future opportunities in the field of web development."
   ],
   "skills": [
     {
@@ -68,7 +68,7 @@ window.PORTFOLIO = {
       "title": "Propane Point",
       "year": "Final Project",
       "description": "aim to help people to find propane stores nearby.",
-      "image": "assets/projects/propane-point-mv88o07d.png",
+      "image": "assets/projects/propane-point-screenshot.png",
       "tags": [
         "Python",
         "Django",

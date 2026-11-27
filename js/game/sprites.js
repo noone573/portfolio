@@ -110,17 +110,6 @@
     "GggggggggggggG",
     "GGGGGGGGGGGGGG",
   ]);
-  // prettier-ignore
-  art("mushroom", [
-    "..rrrr..",
-    ".rrWWrr.",
-    "rrWrrWrr",
-    "rrrrrrrr",
-    ".WWWWWW.",
-    "...WW...",
-    "...WW...",
-    "...WW...",
-  ]);
   art("chick1", [
     ".....rr.....",
     "....rrr.....",
